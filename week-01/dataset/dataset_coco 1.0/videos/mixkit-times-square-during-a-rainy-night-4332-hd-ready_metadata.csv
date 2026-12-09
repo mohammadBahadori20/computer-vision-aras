@@ -1,0 +1,81 @@
+saved_index,file_name,video_source,extraction_time,frame_number,timestamp_sec,timestamp_hms,resolution,lighting_condition,brightness_mean,notes
+0,frame_000000_f0000000_t000000.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,0,0.000,00:00:00.000,1280x720,dark,53.5,underexposed areas
+1,frame_000001_f0000008_t000000.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,8,0.267,00:00:00.267,1280x720,dark,56.7,underexposed areas
+2,frame_000002_f0000015_t000000.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,15,0.500,00:00:00.500,1280x720,dark,57.2,underexposed areas
+3,frame_000003_f0000022_t000000.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,22,0.733,00:00:00.733,1280x720,dark,55.9,underexposed areas
+4,frame_000004_f0000030_t000001.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,30,1.000,00:00:01.000,1280x720,dark,54.6,underexposed areas
+5,frame_000005_f0000038_t000001.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,38,1.267,00:00:01.267,1280x720,dark,55.1,underexposed areas
+6,frame_000006_f0000045_t000001.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,45,1.500,00:00:01.500,1280x720,dark,53.7,underexposed areas
+7,frame_000007_f0000052_t000001.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,52,1.733,00:00:01.733,1280x720,dark,49.6,underexposed areas
+8,frame_000008_f0000060_t000002.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,60,2.000,00:00:02.000,1280x720,dark,52.2,underexposed areas
+9,frame_000009_f0000068_t000002.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,68,2.267,00:00:02.267,1280x720,dark,53.4,underexposed areas
+10,frame_000010_f0000075_t000002.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,75,2.500,00:00:02.500,1280x720,dark,55.8,underexposed areas
+11,frame_000011_f0000082_t000002.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,82,2.733,00:00:02.733,1280x720,dark,55.4,underexposed areas
+12,frame_000012_f0000090_t000003.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,90,3.000,00:00:03.000,1280x720,dim,61.9,underexposed areas
+13,frame_000013_f0000098_t000003.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,98,3.267,00:00:03.267,1280x720,dim,62.6,underexposed areas
+14,frame_000014_f0000105_t000003.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,105,3.500,00:00:03.500,1280x720,dark,59.4,underexposed areas
+15,frame_000015_f0000112_t000003.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,112,3.733,00:00:03.733,1280x720,dim,66.0,underexposed areas
+16,frame_000016_f0000120_t000004.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,120,4.000,00:00:04.000,1280x720,dim,73.5,
+17,frame_000017_f0000128_t000004.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,128,4.267,00:00:04.267,1280x720,dim,71.2,underexposed areas
+18,frame_000018_f0000135_t000004.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,135,4.500,00:00:04.500,1280x720,dim,71.0,underexposed areas
+19,frame_000019_f0000142_t000004.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,142,4.733,00:00:04.733,1280x720,dim,70.4,
+20,frame_000020_f0000150_t000005.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:57+03:30,150,5.000,00:00:05.000,1280x720,dim,63.8,underexposed areas
+21,frame_000021_f0000158_t000005.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,158,5.267,00:00:05.267,1280x720,dim,62.8,underexposed areas
+22,frame_000022_f0000165_t000005.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,165,5.500,00:00:05.500,1280x720,dark,58.7,underexposed areas
+23,frame_000023_f0000172_t000005.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,172,5.733,00:00:05.733,1280x720,dark,55.8,underexposed areas
+24,frame_000024_f0000180_t000006.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,180,6.000,00:00:06.000,1280x720,dark,54.6,underexposed areas
+25,frame_000025_f0000188_t000006.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,188,6.267,00:00:06.267,1280x720,dark,50.9,underexposed areas
+26,frame_000026_f0000195_t000006.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,195,6.500,00:00:06.500,1280x720,dark,52.5,underexposed areas
+27,frame_000027_f0000202_t000006.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,202,6.733,00:00:06.733,1280x720,dark,55.2,underexposed areas
+28,frame_000028_f0000210_t000007.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,210,7.000,00:00:07.000,1280x720,dark,54.2,underexposed areas
+29,frame_000029_f0000218_t000007.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,218,7.267,00:00:07.267,1280x720,dark,51.9,underexposed areas
+30,frame_000030_f0000225_t000007.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,225,7.500,00:00:07.500,1280x720,dark,52.9,underexposed areas
+31,frame_000031_f0000232_t000007.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,232,7.733,00:00:07.733,1280x720,dark,55.2,underexposed areas
+32,frame_000032_f0000240_t000008.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,240,8.000,00:00:08.000,1280x720,dim,61.3,underexposed areas
+33,frame_000033_f0000248_t000008.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,248,8.267,00:00:08.267,1280x720,dim,61.4,underexposed areas
+34,frame_000034_f0000255_t000008.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,255,8.500,00:00:08.500,1280x720,dark,59.0,underexposed areas
+35,frame_000035_f0000262_t000008.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,262,8.733,00:00:08.733,1280x720,dim,61.9,underexposed areas
+36,frame_000036_f0000270_t000009.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,270,9.000,00:00:09.000,1280x720,dim,62.8,underexposed areas
+37,frame_000037_f0000278_t000009.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,278,9.267,00:00:09.267,1280x720,dim,62.3,underexposed areas
+38,frame_000038_f0000285_t000009.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,285,9.500,00:00:09.500,1280x720,dim,66.1,underexposed areas
+39,frame_000039_f0000292_t000009.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,292,9.733,00:00:09.733,1280x720,dim,73.2,
+40,frame_000040_f0000300_t000010.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,300,10.000,00:00:10.000,1280x720,dim,75.8,
+41,frame_000041_f0000308_t000010.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,308,10.267,00:00:10.267,1280x720,dim,71.6,underexposed areas
+42,frame_000042_f0000315_t000010.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,315,10.500,00:00:10.500,1280x720,dim,73.4,
+43,frame_000043_f0000322_t000010.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,322,10.733,00:00:10.733,1280x720,dim,72.5,
+44,frame_000044_f0000330_t000011.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,330,11.000,00:00:11.000,1280x720,dim,73.9,
+45,frame_000045_f0000338_t000011.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:58+03:30,338,11.267,00:00:11.267,1280x720,dim,74.1,
+46,frame_000046_f0000345_t000011.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,345,11.500,00:00:11.500,1280x720,dim,73.2,
+47,frame_000047_f0000352_t000011.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,352,11.733,00:00:11.733,1280x720,dim,73.4,
+48,frame_000048_f0000360_t000012.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,360,12.000,00:00:12.000,1280x720,dim,72.6,
+49,frame_000049_f0000368_t000012.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,368,12.267,00:00:12.267,1280x720,dim,74.0,
+50,frame_000050_f0000375_t000012.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,375,12.500,00:00:12.500,1280x720,dim,73.2,
+51,frame_000051_f0000382_t000012.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,382,12.733,00:00:12.733,1280x720,dim,71.5,
+52,frame_000052_f0000390_t000013.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,390,13.000,00:00:13.000,1280x720,dim,71.6,underexposed areas
+53,frame_000053_f0000398_t000013.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,398,13.267,00:00:13.267,1280x720,dim,77.0,
+54,frame_000054_f0000405_t000013.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,405,13.500,00:00:13.500,1280x720,dim,77.5,
+55,frame_000055_f0000412_t000013.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,412,13.733,00:00:13.733,1280x720,dim,76.0,
+56,frame_000056_f0000420_t000014.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,420,14.000,00:00:14.000,1280x720,dim,77.2,
+57,frame_000057_f0000428_t000014.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,428,14.267,00:00:14.267,1280x720,dim,76.1,
+58,frame_000058_f0000435_t000014.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,435,14.500,00:00:14.500,1280x720,dim,75.7,
+59,frame_000059_f0000442_t000014.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,442,14.733,00:00:14.733,1280x720,dim,74.1,
+60,frame_000060_f0000450_t000015.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,450,15.000,00:00:15.000,1280x720,dim,71.3,underexposed areas
+61,frame_000061_f0000458_t000015.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,458,15.267,00:00:15.267,1280x720,dim,70.9,
+62,frame_000062_f0000465_t000015.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,465,15.500,00:00:15.500,1280x720,dim,72.1,
+63,frame_000063_f0000472_t000015.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,472,15.733,00:00:15.733,1280x720,dim,73.9,
+64,frame_000064_f0000480_t000016.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,480,16.000,00:00:16.000,1280x720,dim,71.3,
+65,frame_000065_f0000488_t000016.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,488,16.267,00:00:16.267,1280x720,dim,70.1,underexposed areas
+66,frame_000066_f0000495_t000016.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,495,16.500,00:00:16.500,1280x720,dim,73.3,
+67,frame_000067_f0000502_t000016.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,502,16.733,00:00:16.733,1280x720,dim,78.7,
+68,frame_000068_f0000510_t000017.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,510,17.000,00:00:17.000,1280x720,dim,77.1,
+69,frame_000069_f0000518_t000017.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,518,17.267,00:00:17.267,1280x720,dim,71.2,
+70,frame_000070_f0000525_t000017.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,525,17.500,00:00:17.500,1280x720,dim,70.0,
+71,frame_000071_f0000532_t000017.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:20:59+03:30,532,17.733,00:00:17.733,1280x720,dim,77.6,
+72,frame_000072_f0000540_t000018.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,540,18.000,00:00:18.000,1280x720,dim,71.2,
+73,frame_000073_f0000548_t000018.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,548,18.267,00:00:18.267,1280x720,dim,65.7,underexposed areas
+74,frame_000074_f0000555_t000018.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,555,18.500,00:00:18.500,1280x720,dim,60.5,underexposed areas
+75,frame_000075_f0000562_t000018.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,562,18.733,00:00:18.733,1280x720,dim,68.6,underexposed areas
+76,frame_000076_f0000570_t000019.000s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,570,19.000,00:00:19.000,1280x720,dim,76.6,
+77,frame_000077_f0000578_t000019.267s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,578,19.267,00:00:19.267,1280x720,dim,78.2,
+78,frame_000078_f0000585_t000019.500s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,585,19.500,00:00:19.500,1280x720,dim,76.6,
+79,frame_000079_f0000592_t000019.733s.jpg,mixkit-times-square-during-a-rainy-night-4332-hd-ready.mp4,2026-12-08T22:21:00+03:30,592,19.733,00:00:19.733,1280x720,dim,77.7,
