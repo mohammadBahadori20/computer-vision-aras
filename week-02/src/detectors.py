@@ -1,0 +1,65 @@
+"""Both adapters take a BGR ndarray and return native-pixel xyxy scores."""
+
+import sys
+from pathlib import Path
+import torch
+
+
+ROOT = Path(__file__).resolve().parents[1] / "models"
+FLOOR = 0.001
+
+
+class YOLO26:
+    weights = ROOT / "yolo26n.pt"
+
+    def __init__(self, device):
+        from ultralytics import YOLO
+
+        self.device = device
+        self.predictor = YOLO(str(self.weights))
+        self.model = self.predictor.model
+
+    def __call__(self, image):
+        result = self.predictor.predict(
+            image,
+            classes=[0],
+            conf=FLOOR,
+            imgsz=640,
+            rect=False,
+            device=self.device,
+            verbose=False,
+        )[0]
+        return result.boxes.data[:, :5].cpu().tolist()
+
+
+class RTDETRv4:
+    weights = ROOT / "rt.pth"
+
+    def __init__(self, device):
+        repo = ROOT / "RT-DETRv4"
+        sys.path.insert(0, str(repo))
+        from engine.core import YAMLConfig
+        from torchvision import transforms as T
+
+        cfg = YAMLConfig(str(repo / "configs/rtv4/rtv4_hgnetv2_s_coco.yml"))
+        cfg.yaml_cfg["HGNetv2"]["pretrained"] = False
+        ckpt = torch.load(self.weights, map_location="cpu", weights_only=True)
+        cfg.model.load_state_dict(ckpt["ema"]["module"])
+        self.model = cfg.model.deploy().eval().to(device)
+        self.post = cfg.postprocessor.deploy().eval().to(device)
+        self.transform = T.Compose([T.Resize((640, 640)), T.ToTensor()])
+        self.device = device
+
+    def __call__(self, image):
+        from PIL import Image
+
+        im = Image.fromarray(image[:, :, ::-1].copy())
+        size = torch.tensor([im.size], device=self.device)
+        x = self.transform(im)[None].to(self.device)
+        labels, boxes, scores = self.post(self.model(x), size)
+        # Deploy mode returns contiguous labels before COCO ID remapping.
+        keep = (labels[0] == 0) & (scores[0] >= FLOOR)
+        return torch.cat((boxes[0, keep], scores[0, keep, None]), 1).cpu().tolist()
+
+
+MODELS = {"yolo26n": YOLO26, "rtdetrv4-s": RTDETRv4}
