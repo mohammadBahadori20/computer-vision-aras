@@ -13,5 +13,4 @@ week-02/models/
 # Datasets
 week-02/data/
 
-# Generated inference results
-week-02/outputs/
+week-02/outputsCPU/
