@@ -1,4 +1,3 @@
-"""Install the exact source snapshot and weights used by the pilot."""
 
 from pathlib import Path
 import hashlib

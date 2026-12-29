@@ -1,4 +1,3 @@
-"""Detect people in a still, a video or a mixed directory. No annotations required."""
 
 from pipeline import parser, execute
 

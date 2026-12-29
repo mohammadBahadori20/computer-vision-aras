@@ -1,4 +1,3 @@
-"""Run both detectors and score their predictions against COCO person annotations."""
 
 import json
 from pathlib import Path

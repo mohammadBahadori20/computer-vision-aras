@@ -27,6 +27,7 @@ class YOLO26S:
             conf=FLOOR,
             imgsz=640,
             rect=False,
+            nms=False,
             device=self.device,
             verbose=False,
         )[0]
@@ -44,6 +45,24 @@ class RTDETRv4:
 
         cfg = YAMLConfig(str(repo / "configs/rtv4/rtv4_hgnetv2_s_coco.yml"))
         cfg.yaml_cfg["HGNetv2"]["pretrained"] = False
+
+        # RT-DETRv4 creates fixed-size positional embeddings with setattr().
+        # Ordinary attributes are not moved by Module.to(), so register them
+        # as non-persistent buffers before moving the model to the target
+        # device. This keeps the vendor implementation unchanged.
+        encoder = cfg.model.encoder
+        if getattr(encoder, "eval_spatial_size", None) is None:
+            encoder.eval_spatial_size = [640, 640]
+            encoder._reset_parameters()
+        for idx in encoder.use_encoder_idx:
+            name = f"pos_embed{idx}"
+            if name in encoder._buffers:
+                encoder._buffers[name] = encoder._buffers[name].to(device)
+            elif hasattr(encoder, name):
+                value = getattr(encoder, name).to(device)
+                delattr(encoder, name)
+                encoder.register_buffer(name, value, persistent=False)
+
         ckpt = torch.load(self.weights, map_location="cpu", weights_only=True)
         cfg.model.load_state_dict(ckpt["ema"]["module"])
         self.model = cfg.model.deploy().eval().to(device)

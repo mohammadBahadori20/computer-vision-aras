@@ -1,4 +1,3 @@
-"""COCO person metrics and confidence tuning from the same ranked matches."""
 
 import contextlib
 import io

@@ -1,4 +1,3 @@
-"""Week 2 entry point. Run from any working directory."""
 
 import argparse
 import json
