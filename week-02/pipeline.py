@@ -7,16 +7,14 @@ import sys
 import time
 from pathlib import Path
 
-import torch
-
-
-
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "src"))
-from src.media import prepare, render
+from media import prepare, render
 
 
-NAMES = ["yolo26n", "rtdetrv4-s"]
+NAMES = ["yolo26s", "rtdetrv4-s"]
+
+WEIGHTS = {"yolo26s": "yolo26s.pt", "rtdetrv4-s": "rt.pth"}
 
 
 def read(path):
@@ -107,7 +105,7 @@ def execute(p, a, scorer_factory=None):
         p.error("Choose a new --out directory to preserve previous runs")
     for n in a.models:
         if not (
-            ROOT / "models" / ("rt.pth" if n == NAMES[1] else "yolo26n.pt")
+            ROOT / "models" / WEIGHTS[n]
         ).is_file():
             p.error("Run python setup_models.py first")
     frames, seconds = prepare(a.source, a.out, opts)
