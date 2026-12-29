@@ -4,13 +4,14 @@ import sys
 from pathlib import Path
 import torch
 
-
 ROOT = Path(__file__).resolve().parents[1] / "models"
 FLOOR = 0.001
 
 
-class YOLO26:
-    weights = ROOT / "yolo26n.pt"
+class YOLO26S:
+    """Ultralytics YOLO26-small person detector."""
+
+    weights = ROOT / "yolo26s.pt"
 
     def __init__(self, device):
         from ultralytics import YOLO
@@ -62,4 +63,4 @@ class RTDETRv4:
         return torch.cat((boxes[0, keep], scores[0, keep, None]), 1).cpu().tolist()
 
 
-MODELS = {"yolo26n": YOLO26, "rtdetrv4-s": RTDETRv4}
+MODELS = {"yolo26s": YOLO26S, "rtdetrv4-s": RTDETRv4}
