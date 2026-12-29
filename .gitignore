@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Downloaded models
+week-02/models/
+
+# Datasets
+week-02/data/
+
+# Generated inference results
+week-02/outputs/

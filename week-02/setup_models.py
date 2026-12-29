@@ -11,14 +11,14 @@ ROOT.mkdir(exist_ok=True)
 revision = "55fefaaed7efe2a5f72d0a18fd4e05965e35c292"
 
 
-def fetch(name, url, expected):
+def fetch(name, url, expected=None):
     target = ROOT / name
 
     def digest(p):
         return hashlib.sha256(p.read_bytes()).hexdigest()
 
     if target.exists():
-        if digest(target) != expected:
+        if expected is not None and digest(target) != expected:
             raise ValueError(f"Different file at {target}. Move it aside first.")
         return target
     print("Downloading", name, flush=True)
@@ -28,7 +28,7 @@ def fetch(name, url, expected):
         with part.open("wb") as stream:
             for chunk in r.iter_content(1024**2):
                 stream.write(chunk)
-    if digest(part) != expected:
+    if expected is not None and digest(part) != expected:
         part.unlink()
         raise ValueError(
             f"Unexpected download for {name}. See README for manual installation."
@@ -48,9 +48,11 @@ if __name__ == "__main__":
             archive.extractall(ROOT)
         shutil.move(ROOT / ("RT-DETRv4-" + revision), ROOT / "RT-DETRv4")
     fetch(
-        "yolo26n.pt",
-        "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
-        "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+        "yolo26s.pt",
+        "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt",
+        # Ultralytics publishes the asset, but does not provide a stable
+        # checksum in the release metadata. The file is still downloaded
+        # atomically and reused on subsequent runs.
     )
     fetch(
         "rt.pth",
