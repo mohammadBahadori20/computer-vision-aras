@@ -1,0 +1,32 @@
+{
+  "model": "rtdetrv4-s",
+  "device": "cuda:0",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "ram_MiB": 15710.08203125,
+  "peak_RSS_MiB": 1645.09765625,
+  "peak_cuda_MiB": 133.3642578125,
+  "python": "3.12.3",
+  "torch": "2.8.0+cu128",
+  "opencv": "4.12.0",
+  "ultralytics": "8.4.250",
+  "input_size": [
+    640,
+    640
+  ],
+  "parameters": 10434867,
+  "checkpoint_MiB": 161.43646240234375,
+  "sha256": "238a3f6537bf3b75b55e73f91f9d4cec8d21259b4908b3f21896f3e038b5a3ee",
+  "latency_ms": 55.98457540228173,
+  "p95_ms": 66.82574540609494,
+  "fps": 17.86206277022588,
+  "repeat_ms": [
+    56.38696835863926,
+    56.21900963773756,
+    55.347748210468374
+  ],
+  "warmup": 5,
+  "repeats": 3,
+  "threads": 4
+}

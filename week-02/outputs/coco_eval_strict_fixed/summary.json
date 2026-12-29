@@ -1,0 +1,196 @@
+{
+  "yolo26s": {
+    "model": "yolo26s",
+    "device": "cuda:0",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "ram_MiB": 15710.08203125,
+    "peak_RSS_MiB": 1422.10546875,
+    "peak_cuda_MiB": 110.5283203125,
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "opencv": "4.12.0",
+    "ultralytics": "8.4.250",
+    "input_size": [
+      640,
+      640
+    ],
+    "parameters": 10009784,
+    "checkpoint_MiB": 19.476628303527832,
+    "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+    "latency_ms": 10.590801493957132,
+    "p95_ms": 12.732187996152785,
+    "fps": 94.42156012182619,
+    "repeat_ms": [
+      10.57031657181056,
+      10.709123151115975,
+      10.492964758944858
+    ],
+    "warmup": 5,
+    "repeats": 3,
+    "threads": 4,
+    "threshold": 0.25,
+    "labeled_frames": 191,
+    "excluded_frames": 0,
+    "TP": 1419,
+    "FP": 365,
+    "FN": 216,
+    "precision": 0.7954035874439462,
+    "recall": 0.8678899082568807,
+    "F1": 0.8300672711319099,
+    "mAP50": 0.8941798025764239,
+    "mAP50_95": 0.5381369572117911,
+    "frame_groups": {
+      "lighting/normal": {
+        "TP": 448,
+        "FP": 103,
+        "FN": 82,
+        "precision": 0.8130671506352087,
+        "recall": 0.8452830188679246,
+        "F1": 0.8288621646623496
+      },
+      "lighting/dark": {
+        "TP": 157,
+        "FP": 79,
+        "FN": 26,
+        "precision": 0.6652542372881356,
+        "recall": 0.8579234972677595,
+        "F1": 0.7494033412887828
+      },
+      "lighting/dim": {
+        "TP": 814,
+        "FP": 183,
+        "FN": 108,
+        "precision": 0.8164493480441324,
+        "recall": 0.8828633405639913,
+        "F1": 0.8483585200625325
+      }
+    },
+    "object_groups": {
+      "height/medium": {
+        "TP": 1121,
+        "FN": 109,
+        "recall": 0.9113821138211382
+      },
+      "occlusion/False": {
+        "TP": 1266,
+        "FN": 120,
+        "recall": 0.9134199134199135
+      },
+      "height/large": {
+        "TP": 158,
+        "FN": 3,
+        "recall": 0.9813664596273292
+      },
+      "height/small": {
+        "TP": 140,
+        "FN": 104,
+        "recall": 0.5737704918032787
+      },
+      "occlusion/True": {
+        "TP": 153,
+        "FN": 96,
+        "recall": 0.6144578313253012
+      }
+    },
+    "render_seconds": 3.228255940019153
+  },
+  "rtdetrv4-s": {
+    "model": "rtdetrv4-s",
+    "device": "cuda:0",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13620H",
+    "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "ram_MiB": 15710.08203125,
+    "peak_RSS_MiB": 1645.09765625,
+    "peak_cuda_MiB": 133.3642578125,
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "opencv": "4.12.0",
+    "ultralytics": "8.4.250",
+    "input_size": [
+      640,
+      640
+    ],
+    "parameters": 10434867,
+    "checkpoint_MiB": 161.43646240234375,
+    "sha256": "238a3f6537bf3b75b55e73f91f9d4cec8d21259b4908b3f21896f3e038b5a3ee",
+    "latency_ms": 55.98457540228173,
+    "p95_ms": 66.82574540609494,
+    "fps": 17.86206277022588,
+    "repeat_ms": [
+      56.38696835863926,
+      56.21900963773756,
+      55.347748210468374
+    ],
+    "warmup": 5,
+    "repeats": 3,
+    "threads": 4,
+    "threshold": 0.25,
+    "labeled_frames": 191,
+    "excluded_frames": 0,
+    "TP": 1511,
+    "FP": 888,
+    "FN": 124,
+    "precision": 0.629845769070446,
+    "recall": 0.9241590214067278,
+    "F1": 0.7491323748140803,
+    "mAP50": 0.9086366396615071,
+    "mAP50_95": 0.5460353775845125,
+    "frame_groups": {
+      "lighting/normal": {
+        "TP": 479,
+        "FP": 248,
+        "FN": 51,
+        "precision": 0.6588720770288858,
+        "recall": 0.9037735849056604,
+        "F1": 0.762132060461416
+      },
+      "lighting/dark": {
+        "TP": 163,
+        "FP": 200,
+        "FN": 20,
+        "precision": 0.4490358126721763,
+        "recall": 0.8907103825136612,
+        "F1": 0.5970695970695971
+      },
+      "lighting/dim": {
+        "TP": 869,
+        "FP": 440,
+        "FN": 53,
+        "precision": 0.6638655462184874,
+        "recall": 0.9425162689804772,
+        "F1": 0.7790228597041685
+      }
+    },
+    "object_groups": {
+      "height/medium": {
+        "TP": 1170,
+        "FN": 60,
+        "recall": 0.9512195121951219
+      },
+      "occlusion/False": {
+        "TP": 1315,
+        "FN": 71,
+        "recall": 0.9487734487734488
+      },
+      "height/large": {
+        "TP": 160,
+        "FN": 1,
+        "recall": 0.9937888198757764
+      },
+      "height/small": {
+        "TP": 181,
+        "FN": 63,
+        "recall": 0.7418032786885246
+      },
+      "occlusion/True": {
+        "TP": 196,
+        "FN": 53,
+        "recall": 0.7871485943775101
+      }
+    },
+    "render_seconds": 3.2921661749714985
+  }
+}
